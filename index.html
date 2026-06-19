@@ -353,8 +353,8 @@
 <script>
 
 /* ============ CLOUD (Supabase) ============ */
-const SB_URL="COLE_AQUI_SUA_PROJECT_URL";
-const SB_KEY="COLE_AQUI_SUA_ANON_KEY";
+const SB_URL="https://gsfzfgyayremcygixfiy.supabase.co";
+const SB_KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImdzZnpmZ3lheXJlbWN5Z2l4Zml5Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODE4Njg1MjgsImV4cCI6MjA5NzQ0NDUyOH0.xatjPyV-U4jBk8nekHD7cXH_sj7-uoEFY8-lkv_Eyqw";
 let sb=null, syncT=null, booted=false;
 function setSync(s){var el=document.getElementById("syncDot");if(!el)return;el.style.background=(s==="ok"?"#43C683":(s==="err"?"#D9694F":"#E2AC3E"));}
 function scheduleSync(){if(!sb)return;setSync("wait");clearTimeout(syncT);syncT=setTimeout(cloudPush,1500);}
